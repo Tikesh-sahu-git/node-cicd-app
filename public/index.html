@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CI/CD Node App | DevOps Pipeline</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #fff;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            padding: 40px 35px;
+            max-width: 450px;
+            width: 100%;
+            border-radius: 18px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            animation: slideUp 1s ease;
+        }
+
+        h1 {
+            font-size: 26px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .status {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #7CFF9E;
+        }
+
+        .status span {
+            width: 10px;
+            height: 10px;
+            background: #7CFF9E;
+            border-radius: 50%;
+            margin-right: 8px;
+            animation: pulse 1.5s infinite;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #ddd;
+            margin-bottom: 22px;
+        }
+
+        .info {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            font-size: 13px;
+            text-align: left;
+        }
+
+        .info div {
+            margin-bottom: 6px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            border: none;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 25px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 114, 255, 0.6);
+        }
+
+        footer {
+            margin-top: 18px;
+            font-size: 12px;
+            color: #aaa;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 0.4;
+            }
+
+            50% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 0.4;
+            }
+        }
+
+        @media(max-width:480px) {
+            .card {
+                padding: 30px 25px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>🚀 Node.js CI/CD Pipeline</h1>
+
+        <div class="status">
+            <span></span> Deployment Active
+        </div>
+
+        <p>
+            This application is automatically deployed using
+            Docker containers and GitHub Actions CI/CD pipeline.
+        </p>
+
+        <div class="info">
+            <div>⚙️ Backend: Node.js + Express</div>
+            <div>🐳 Container: Docker</div>
+            <div>🤖 CI/CD: GitHub Actions</div>
+            <div>☁️ Hosting: Cloud Server</div>
+        </div>
+
+        <button onclick="checkStatus()">
+            Check Deployment
+        </button>
+
+        <footer>
+            © 2026 | Built by DevOps Engineer 🚀
+        </footer>
+
+    </div>
+
+    <script>
+        function checkStatus() {
+            alert("✅ CI/CD Pipeline Working Successfully!");
+        }
+    </script>
+
+</body>
+
+</html>
